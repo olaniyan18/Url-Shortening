@@ -1,0 +1,47 @@
+/** @format */
+
+.fourth {
+  background-color: var(--color-d-violet);
+}
+
+.fourth div {
+  background: url("../../images/bg-boost-desktop.svg") no-repeat;
+  width: -webkit-fill-available;
+  padding: 50px 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  /* height: 200px; */
+  background-size: cover;
+  justify-content: center;
+}
+
+.fourth h3 {
+  font-size: 30px;
+  color: white;
+  font-family: var(--font-pop);
+  font-weight: 700;
+  margin: 0;
+}
+
+.fourth button {
+  width: fit-content;
+  padding: 10px 35px;
+  border: 0;
+  background-color: var(--color-cyan);
+  color: white;
+  font-size: 18px;
+  font-family: var(--font-pop);
+  border-radius: 32px;
+  font-weight: 600;
+  cursor: not-allowed;
+}
+
+@media only screen and (max-width: 860px) {
+  .fourth div {
+    background: url("../../images/bg-boost-mobile.svg") no-repeat;
+    background-size: cover;
+    padding: 50px 25px;
+  }
+}

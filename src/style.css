@@ -1,0 +1,26 @@
+/** @format */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+:root {
+  --color-cyan: hsl(180, 66%, 49%);
+  --color-d-violet: hsl(257, 27%, 26%);
+
+  --color-red: hsl(0, 87%, 67%);
+
+  --color-gray: hsl(210, 6%, 94%);
+  --color-gray-violet: hsl(257, 7%, 63%);
+  --color-dark-blue: hsl(255, 11%, 22%);
+  --color-dark-violet: hsl(260, 8%, 14%);
+
+  --font-pop: "Poppins";
+}

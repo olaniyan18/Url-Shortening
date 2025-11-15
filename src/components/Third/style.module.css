@@ -1,0 +1,158 @@
+/** @format */
+
+.third {
+  padding: 120px 100px;
+  background-color: var(--color-gray);
+  margin-top: -75px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  position: relative;
+  width: -webkit-fill-available;
+}
+
+.container1 {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+}
+
+.container1 h3 {
+  font-weight: 700;
+  margin: 0;
+  font-size: 30px;
+  font-family: var(--font-pop);
+  color: var(--color-d-violet);
+}
+
+.container1 span {
+  width: 49%;
+  font-size: 18px;
+  font-family: var(--font-pop);
+  color: var(--color-gray-violet);
+  font-weight: 500;
+}
+
+.container2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+  position: relative;
+  z-index: 1000;
+}
+
+.div1,
+.div2,
+.div3 {
+  background-color: white;
+  padding: 40px 24px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: fit-content;
+}
+
+.div2 {
+  margin-top: 45px;
+}
+
+.div3 {
+  margin-top: 90px;
+}
+
+.div1 h3,
+.div2 h3,
+.div3 h3 {
+  margin: 0;
+  font-size: 25px;
+  font-family: var(--font-pop);
+  color: var(--color-d-violet);
+  font-weight: 700;
+}
+
+.div1 span,
+.div2 span,
+.div3 span {
+  font-size: 18px;
+  font-family: var(--font-pop);
+  color: var(--color-gray-violet);
+  font-weight: 500;
+}
+
+.img {
+  width: fit-content;
+  background-color: var(--color-d-violet);
+  padding: 24px;
+  border-radius: 70px;
+  position: relative;
+  top: -90px;
+  margin-bottom: -80px;
+  left: 10px;
+}
+
+.hr {
+  margin-top: 23px;
+  width: -webkit-fill-available;
+  position: relative;
+}
+
+.line hr {
+  width: -webkit-fill-available;
+  border: 3px solid var(--color-cyan);
+  position: relative;
+  top: -220px;
+}
+
+@media only screen and (max-width: 1110px) {
+  .third {
+    padding: 110px 25px;
+    gap: 80px;
+  }
+  .container1 span {
+    width: 100%;
+  }
+
+  .div1,
+  .div2,
+  .div3 {
+    align-items: center;
+    text-align: center;
+  }
+
+  .div1 span,
+  .div2 span,
+  .div3 span {
+    text-align: center;
+  }
+
+  .div2,
+  .div3 {
+    margin: 0;
+  }
+
+  .container2 {
+    gap: 100px;
+    grid-template-columns: 1fr;
+  }
+  .img {
+    left: 0;
+  }
+
+  .line {
+    display: flex;
+    justify-content: center;
+  }
+
+  .line hr {
+    width: 9px;
+    background-color: var(--color-cyan);
+    height: 730px;
+    transform: rotate(0deg);
+    border: 0;
+    position: absolute;
+    top: 100px;
+  }
+}

@@ -1,0 +1,81 @@
+/** @format */
+
+.second {
+  padding: 15px 100px;
+  z-index: 1000;
+  position: relative;
+}
+
+.bg {
+  background-color: var(--color-d-violet);
+  border-radius: 16px;
+}
+
+.bg2 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: url("../../images/bg-shorten-desktop.svg") no-repeat;
+  padding: 32px;
+  justify-content: center;
+  border-radius: 16px;
+  background-size: cover;
+}
+
+.bg2 input {
+  padding: 16px;
+  font-size: 18px;
+  font-family: var(--font-pop);
+  border-radius: 10px;
+  width: 75%;
+  border: 0;
+  color: var(--color-d-violet);
+}
+
+.bg2 input:focus {
+  outline: none;
+}
+
+.bg2 input::placeholder {
+  font-weight: 500;
+}
+
+.bg2 button {
+  border: 0;
+  background-color: var(--color-cyan);
+  font-size: 18px;
+  font-family: var(--font-pop);
+  font-weight: 500;
+  padding: 16px 40px;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+@media only screen and (max-width: 860px) {
+  .bg2 {
+    background: url("../../images/bg-shorten-mobile.svg") no-repeat;
+    background-size: contain;
+    flex-direction: column;
+    background-position-x: right;
+    padding: 24px;
+    border-radius: 8px;
+  }
+
+  .second {
+    padding: 15px 25px;
+    margin-top: 50px;
+  }
+
+  .bg2 input {
+    padding: 8px 16px;
+    width: -webkit-fill-available;
+    border-radius: 6px;
+  }
+
+  .bg2 button {
+    width: -webkit-fill-available;
+    padding: 8px 20px;
+    border-radius: 6px;
+  }
+}

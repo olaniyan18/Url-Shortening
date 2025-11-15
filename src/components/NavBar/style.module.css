@@ -1,0 +1,117 @@
+/** @format */
+
+.navbar {
+  padding: 50px 100px;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.container1 {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.container1 ul {
+  padding: 0;
+  margin: 0;
+  display: flex;
+
+  list-style: none;
+  gap: 16px;
+  font-family: var(--font-pop);
+  color: var(--color-gray-violet);
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.button {
+  display: flex;
+  gap: 16px;
+}
+
+.login {
+  font-family: var(--font-pop);
+  border: 0;
+  background-color: transparent;
+  color: var(--color-gray-violet);
+  font-weight: 700;
+  font-size: 18px;
+  cursor: not-allowed;
+}
+
+.signup {
+  background-color: var(--color-cyan);
+  border: 0;
+  padding: 10px 24px;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: var(--font-pop);
+  border-radius: 48px;
+  cursor: not-allowed;
+}
+
+.dropdown {
+  display: none;
+}
+
+.menu {
+  display: none !important;
+  fill: var(--color-gray-violet) !important;
+  position: relative;
+}
+
+@media only screen and (max-width: 860px) {
+  .menu {
+    display: block !important;
+    cursor: pointer;
+  }
+
+  .container1 ul,
+  .button {
+    display: none;
+  }
+
+  .navbar {
+    padding: 30px 40px;
+  }
+
+  .dropdown {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    position: absolute;
+    top: 85%;
+    right: 32px;
+    background-color: var(--color-d-violet);
+    padding: 0 24px;
+    width: 70%;
+    border-radius: 16px;
+  }
+
+  .ul ul {
+    margin: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    color: white;
+    font-family: var(--font-pop);
+    padding: 24px 0;
+    border-bottom: 1px solid var(--color-gray);
+  }
+
+  .button2 {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 30px;
+  }
+
+  .button2 button {
+    cursor: not-allowed;
+  }
+}
